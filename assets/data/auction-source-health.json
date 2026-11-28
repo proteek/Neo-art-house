@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T08:00:32.625709Z",
+  "updated": "2026-11-28T20:16:40.007234Z",
   "sources": [
     {
       "house": "Christie's",
@@ -97,8 +97,8 @@
       "enabled": true,
       "calendarUrl": "https://www.saffronart.com/",
       "status": "Official homepage upcoming-auctions adapter enabled",
-      "reachable": false,
-      "error": "The read operation timed out"
+      "reachable": true,
+      "recordsFound": 0
     },
     {
       "house": "China Guardian",
