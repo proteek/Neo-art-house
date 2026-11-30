@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T20:40:31.027613Z",
+  "updated": "2026-11-30T08:39:48.385767Z",
   "sources": [
     {
       "house": "Christie's",
@@ -8,7 +8,7 @@
       "calendarUrl": "https://www.christies.com/en/calendar",
       "status": "Official calendar adapter enabled",
       "reachable": true,
-      "recordsFound": 0
+      "recordsFound": 34
     },
     {
       "house": "Sotheby's",
