@@ -1,36 +1,16 @@
 {
   "_readme": "Generated every 6 hours. Public dataset contains upcoming sales only, from the editorial calendar plus explicitly permitted official feeds.",
-  "updated": "2026-12-06T20:41:57.553615Z",
-  "count": 35,
+  "updated": "2026-12-07T08:31:09.210439Z",
+  "count": 34,
   "sourceCounts": {
-    "feed": 35
+    "feed": 34
   },
   "windows": {
     "7": 27,
-    "30": 35,
-    "90": 35
+    "30": 34,
+    "90": 34
   },
   "alerts": [
-    {
-      "id": "58574537c8b4",
-      "house": "Phillips",
-      "houseCode": "PHI",
-      "logo": null,
-      "logoStatus": "permission_required",
-      "sale": "The New York Watch Auction: XV",
-      "city": "New York",
-      "saleDate": "2026-12-06",
-      "dateLabel": "New York Auction 5 – 6 December 2026",
-      "url": "https://www.phillips.com/",
-      "note": "Imported from Phillips’ official public auction page.",
-      "buyerAlert": "",
-      "urgent": false,
-      "urgency": "critical",
-      "daysToSale": 0,
-      "lots": [],
-      "sourceMode": "feed",
-      "lastBuilt": "2026-12-06T20:41:57.553615Z"
-    },
     {
       "id": "0149d55a7794",
       "house": "Christie's",
@@ -46,10 +26,10 @@
       "buyerAlert": "",
       "urgent": false,
       "urgency": "critical",
-      "daysToSale": 2,
+      "daysToSale": 1,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-06T20:41:57.553615Z"
+      "lastBuilt": "2026-12-07T08:31:09.210439Z"
     },
     {
       "id": "7b8b5b307d3b",
@@ -66,10 +46,10 @@
       "buyerAlert": "",
       "urgent": false,
       "urgency": "critical",
-      "daysToSale": 2,
+      "daysToSale": 1,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-06T20:41:57.553615Z"
+      "lastBuilt": "2026-12-07T08:31:09.210439Z"
     },
     {
       "id": "6baa275a0f24",
@@ -86,10 +66,10 @@
       "buyerAlert": "",
       "urgent": false,
       "urgency": "critical",
-      "daysToSale": 2,
+      "daysToSale": 1,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-06T20:41:57.553615Z"
+      "lastBuilt": "2026-12-07T08:31:09.210439Z"
     },
     {
       "id": "2d0abb0abaf3",
@@ -106,10 +86,10 @@
       "buyerAlert": "",
       "urgent": false,
       "urgency": "critical",
-      "daysToSale": 2,
+      "daysToSale": 1,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-06T20:41:57.553615Z"
+      "lastBuilt": "2026-12-07T08:31:09.210439Z"
     },
     {
       "id": "e1c2a8e18c17",
@@ -126,10 +106,10 @@
       "buyerAlert": "",
       "urgent": false,
       "urgency": "critical",
-      "daysToSale": 2,
+      "daysToSale": 1,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-06T20:41:57.553615Z"
+      "lastBuilt": "2026-12-07T08:31:09.210439Z"
     },
     {
       "id": "8267f9b56c00",
@@ -145,11 +125,11 @@
       "note": "Imported from Christie’s official auction calendar.",
       "buyerAlert": "",
       "urgent": false,
-      "urgency": "soon",
-      "daysToSale": 3,
+      "urgency": "critical",
+      "daysToSale": 2,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-06T20:41:57.553615Z"
+      "lastBuilt": "2026-12-07T08:31:09.210439Z"
     },
     {
       "id": "4e898067855d",
@@ -165,11 +145,11 @@
       "note": "Imported from Christie’s official auction calendar.",
       "buyerAlert": "",
       "urgent": false,
-      "urgency": "soon",
-      "daysToSale": 3,
+      "urgency": "critical",
+      "daysToSale": 2,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-06T20:41:57.553615Z"
+      "lastBuilt": "2026-12-07T08:31:09.210439Z"
     },
     {
       "id": "5773222641f4",
@@ -185,11 +165,11 @@
       "note": "Imported from Christie’s official auction calendar.",
       "buyerAlert": "",
       "urgent": false,
-      "urgency": "soon",
-      "daysToSale": 3,
+      "urgency": "critical",
+      "daysToSale": 2,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-06T20:41:57.553615Z"
+      "lastBuilt": "2026-12-07T08:31:09.210439Z"
     },
     {
       "id": "6017506fc8c8",
@@ -205,11 +185,11 @@
       "note": "Imported from Christie’s official auction calendar.",
       "buyerAlert": "",
       "urgent": false,
-      "urgency": "soon",
-      "daysToSale": 3,
+      "urgency": "critical",
+      "daysToSale": 2,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-06T20:41:57.553615Z"
+      "lastBuilt": "2026-12-07T08:31:09.210439Z"
     },
     {
       "id": "9fcd10ed2178",
@@ -225,11 +205,11 @@
       "note": "Imported from Christie’s official auction calendar.",
       "buyerAlert": "",
       "urgent": false,
-      "urgency": "soon",
-      "daysToSale": 3,
+      "urgency": "critical",
+      "daysToSale": 2,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-06T20:41:57.553615Z"
+      "lastBuilt": "2026-12-07T08:31:09.210439Z"
     },
     {
       "id": "c4bb3730a769",
@@ -246,10 +226,10 @@
       "buyerAlert": "",
       "urgent": false,
       "urgency": "soon",
-      "daysToSale": 4,
+      "daysToSale": 3,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-06T20:41:57.553615Z"
+      "lastBuilt": "2026-12-07T08:31:09.210439Z"
     },
     {
       "id": "bbaf69fa44d8",
@@ -266,10 +246,10 @@
       "buyerAlert": "",
       "urgent": false,
       "urgency": "soon",
-      "daysToSale": 4,
+      "daysToSale": 3,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-06T20:41:57.553615Z"
+      "lastBuilt": "2026-12-07T08:31:09.210439Z"
     },
     {
       "id": "5769a6debbe1",
@@ -286,10 +266,10 @@
       "buyerAlert": "",
       "urgent": false,
       "urgency": "soon",
-      "daysToSale": 4,
+      "daysToSale": 3,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-06T20:41:57.553615Z"
+      "lastBuilt": "2026-12-07T08:31:09.210439Z"
     },
     {
       "id": "52383cf87628",
@@ -306,10 +286,10 @@
       "buyerAlert": "",
       "urgent": false,
       "urgency": "soon",
-      "daysToSale": 4,
+      "daysToSale": 3,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-06T20:41:57.553615Z"
+      "lastBuilt": "2026-12-07T08:31:09.210439Z"
     },
     {
       "id": "1b5cef3c90ee",
@@ -326,10 +306,10 @@
       "buyerAlert": "",
       "urgent": false,
       "urgency": "soon",
-      "daysToSale": 4,
+      "daysToSale": 3,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-06T20:41:57.553615Z"
+      "lastBuilt": "2026-12-07T08:31:09.210439Z"
     },
     {
       "id": "3c47167fd889",
@@ -346,10 +326,10 @@
       "buyerAlert": "",
       "urgent": false,
       "urgency": "soon",
-      "daysToSale": 4,
+      "daysToSale": 3,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-06T20:41:57.553615Z"
+      "lastBuilt": "2026-12-07T08:31:09.210439Z"
     },
     {
       "id": "9d20908151d4",
@@ -366,10 +346,10 @@
       "buyerAlert": "",
       "urgent": false,
       "urgency": "soon",
-      "daysToSale": 4,
+      "daysToSale": 3,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-06T20:41:57.553615Z"
+      "lastBuilt": "2026-12-07T08:31:09.210439Z"
     },
     {
       "id": "47358eec6485",
@@ -386,10 +366,10 @@
       "buyerAlert": "",
       "urgent": false,
       "urgency": "soon",
-      "daysToSale": 4,
+      "daysToSale": 3,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-06T20:41:57.553615Z"
+      "lastBuilt": "2026-12-07T08:31:09.210439Z"
     },
     {
       "id": "2e3b8d2617fd",
@@ -406,10 +386,10 @@
       "buyerAlert": "",
       "urgent": false,
       "urgency": "soon",
-      "daysToSale": 5,
+      "daysToSale": 4,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-06T20:41:57.553615Z"
+      "lastBuilt": "2026-12-07T08:31:09.210439Z"
     },
     {
       "id": "860ba7ddcf0f",
@@ -426,10 +406,10 @@
       "buyerAlert": "",
       "urgent": false,
       "urgency": "soon",
-      "daysToSale": 5,
+      "daysToSale": 4,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-06T20:41:57.553615Z"
+      "lastBuilt": "2026-12-07T08:31:09.210439Z"
     },
     {
       "id": "d48a7e9f1ea5",
@@ -446,10 +426,10 @@
       "buyerAlert": "",
       "urgent": false,
       "urgency": "soon",
-      "daysToSale": 5,
+      "daysToSale": 4,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-06T20:41:57.553615Z"
+      "lastBuilt": "2026-12-07T08:31:09.210439Z"
     },
     {
       "id": "d1023aee3637",
@@ -466,10 +446,10 @@
       "buyerAlert": "",
       "urgent": false,
       "urgency": "soon",
-      "daysToSale": 5,
+      "daysToSale": 4,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-06T20:41:57.553615Z"
+      "lastBuilt": "2026-12-07T08:31:09.210439Z"
     },
     {
       "id": "14870b760e91",
@@ -486,10 +466,10 @@
       "buyerAlert": "",
       "urgent": false,
       "urgency": "soon",
-      "daysToSale": 5,
+      "daysToSale": 4,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-06T20:41:57.553615Z"
+      "lastBuilt": "2026-12-07T08:31:09.210439Z"
     },
     {
       "id": "bd2902fe1508",
@@ -506,10 +486,10 @@
       "buyerAlert": "",
       "urgent": false,
       "urgency": "soon",
-      "daysToSale": 5,
+      "daysToSale": 4,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-06T20:41:57.553615Z"
+      "lastBuilt": "2026-12-07T08:31:09.210439Z"
     },
     {
       "id": "d5874f0d9aba",
@@ -526,10 +506,10 @@
       "buyerAlert": "",
       "urgent": false,
       "urgency": "soon",
-      "daysToSale": 5,
+      "daysToSale": 4,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-06T20:41:57.553615Z"
+      "lastBuilt": "2026-12-07T08:31:09.210439Z"
     },
     {
       "id": "6c48fbfb784b",
@@ -546,10 +526,10 @@
       "buyerAlert": "",
       "urgent": false,
       "urgency": "soon",
-      "daysToSale": 6,
+      "daysToSale": 5,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-06T20:41:57.553615Z"
+      "lastBuilt": "2026-12-07T08:31:09.210439Z"
     },
     {
       "id": "4ecad55d56f2",
@@ -565,11 +545,11 @@
       "note": "Imported from Christie’s official auction calendar.",
       "buyerAlert": "",
       "urgent": false,
-      "urgency": "upcoming",
-      "daysToSale": 8,
+      "urgency": "soon",
+      "daysToSale": 7,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-06T20:41:57.553615Z"
+      "lastBuilt": "2026-12-07T08:31:09.210439Z"
     },
     {
       "id": "2a4e0da305f8",
@@ -586,10 +566,10 @@
       "buyerAlert": "",
       "urgent": false,
       "urgency": "upcoming",
-      "daysToSale": 9,
+      "daysToSale": 8,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-06T20:41:57.553615Z"
+      "lastBuilt": "2026-12-07T08:31:09.210439Z"
     },
     {
       "id": "a63d6ceba115",
@@ -606,10 +586,10 @@
       "buyerAlert": "",
       "urgent": false,
       "urgency": "upcoming",
-      "daysToSale": 9,
+      "daysToSale": 8,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-06T20:41:57.553615Z"
+      "lastBuilt": "2026-12-07T08:31:09.210439Z"
     },
     {
       "id": "4c27ea5cd70d",
@@ -626,10 +606,10 @@
       "buyerAlert": "",
       "urgent": false,
       "urgency": "upcoming",
-      "daysToSale": 9,
+      "daysToSale": 8,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-06T20:41:57.553615Z"
+      "lastBuilt": "2026-12-07T08:31:09.210439Z"
     },
     {
       "id": "fd8ed89eb036",
@@ -646,10 +626,10 @@
       "buyerAlert": "",
       "urgent": false,
       "urgency": "upcoming",
-      "daysToSale": 9,
+      "daysToSale": 8,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-06T20:41:57.553615Z"
+      "lastBuilt": "2026-12-07T08:31:09.210439Z"
     },
     {
       "id": "6d8fe55f9182",
@@ -666,10 +646,10 @@
       "buyerAlert": "",
       "urgent": false,
       "urgency": "upcoming",
-      "daysToSale": 9,
+      "daysToSale": 8,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-06T20:41:57.553615Z"
+      "lastBuilt": "2026-12-07T08:31:09.210439Z"
     },
     {
       "id": "0fb7be03878a",
@@ -686,10 +666,10 @@
       "buyerAlert": "",
       "urgent": false,
       "urgency": "upcoming",
-      "daysToSale": 9,
+      "daysToSale": 8,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-06T20:41:57.553615Z"
+      "lastBuilt": "2026-12-07T08:31:09.210439Z"
     },
     {
       "id": "9745c3c8bde4",
@@ -706,10 +686,10 @@
       "buyerAlert": "",
       "urgent": false,
       "urgency": "upcoming",
-      "daysToSale": 10,
+      "daysToSale": 9,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-06T20:41:57.553615Z"
+      "lastBuilt": "2026-12-07T08:31:09.210439Z"
     }
   ]
 }
