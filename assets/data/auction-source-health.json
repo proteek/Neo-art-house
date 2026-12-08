@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T02:16:08.791440Z",
+  "updated": "2026-12-08T18:44:42.574538Z",
   "sources": [
     {
       "house": "Christie's",
@@ -35,7 +35,7 @@
       "calendarUrl": "https://www.phillips.com/",
       "status": "Official homepage auction adapter enabled",
       "reachable": true,
-      "recordsFound": 6
+      "recordsFound": 5
     },
     {
       "house": "Artcurial",
@@ -80,7 +80,7 @@
       "calendarUrl": "https://www.astaguru.com/auctions/upcoming",
       "status": "Official upcoming-auctions adapter enabled",
       "reachable": true,
-      "recordsFound": 0
+      "recordsFound": 1
     },
     {
       "house": "Pundole's",
