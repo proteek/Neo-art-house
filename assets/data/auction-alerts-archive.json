@@ -1,7 +1,7 @@
 {
   "_readme": "Historical auction alerts archived automatically by the six-hour builder.",
-  "updated": "2026-12-11T15:21:30.490902Z",
-  "count": 35,
+  "updated": "2026-12-12T09:44:42.086388Z",
+  "count": 37,
   "alerts": [
     {
       "id": "f5ea33d22849",
@@ -18,10 +18,10 @@
       "buyerAlert": "",
       "urgent": false,
       "urgency": "past",
-      "daysToSale": -189,
+      "daysToSale": -190,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-11T15:21:30.490902Z"
+      "lastBuilt": "2026-12-12T09:44:42.086388Z"
     },
     {
       "id": "c56a2bcc9082",
@@ -38,10 +38,10 @@
       "buyerAlert": "",
       "urgent": false,
       "urgency": "past",
-      "daysToSale": -181,
+      "daysToSale": -182,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-11T15:21:30.490902Z"
+      "lastBuilt": "2026-12-12T09:44:42.086388Z"
     },
     {
       "id": "5380e6549eb0",
@@ -58,10 +58,10 @@
       "buyerAlert": "",
       "urgent": false,
       "urgency": "past",
-      "daysToSale": -181,
+      "daysToSale": -182,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-11T15:21:30.490902Z"
+      "lastBuilt": "2026-12-12T09:44:42.086388Z"
     },
     {
       "id": "204eb2cdb846",
@@ -78,10 +78,10 @@
       "buyerAlert": "",
       "urgent": false,
       "urgency": "past",
-      "daysToSale": -176,
+      "daysToSale": -177,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-11T15:21:30.490902Z"
+      "lastBuilt": "2026-12-12T09:44:42.086388Z"
     },
     {
       "id": "baf4d2bdf0ea",
@@ -98,10 +98,10 @@
       "buyerAlert": "",
       "urgent": false,
       "urgency": "past",
-      "daysToSale": -163,
+      "daysToSale": -164,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-11T15:21:30.490902Z"
+      "lastBuilt": "2026-12-12T09:44:42.086388Z"
     },
     {
       "id": "f5b78da02014",
@@ -118,7 +118,7 @@
       "buyerAlert": "Export limits likely",
       "urgent": true,
       "urgency": "past",
-      "daysToSale": -92,
+      "daysToSale": -93,
       "lots": [
         {
           "artist": "Nicholas Roerich",
@@ -138,7 +138,7 @@
         }
       ],
       "sourceMode": "editorial",
-      "lastBuilt": "2026-12-11T15:21:30.490902Z"
+      "lastBuilt": "2026-12-12T09:44:42.086388Z"
     },
     {
       "id": "ed11f4f724ef",
@@ -155,10 +155,10 @@
       "buyerAlert": "",
       "urgent": false,
       "urgency": "past",
-      "daysToSale": -92,
+      "daysToSale": -93,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-11T15:21:30.490902Z"
+      "lastBuilt": "2026-12-12T09:44:42.086388Z"
     },
     {
       "id": "447d9e0a028c",
@@ -175,10 +175,10 @@
       "buyerAlert": "Closing",
       "urgent": true,
       "urgency": "past",
-      "daysToSale": -87,
+      "daysToSale": -88,
       "lots": [],
       "sourceMode": "editorial",
-      "lastBuilt": "2026-12-11T15:21:30.490902Z"
+      "lastBuilt": "2026-12-12T09:44:42.086388Z"
     },
     {
       "id": "db993b81e1cf",
@@ -195,10 +195,10 @@
       "buyerAlert": "Registration closes early",
       "urgent": true,
       "urgency": "past",
-      "daysToSale": -87,
+      "daysToSale": -88,
       "lots": [],
       "sourceMode": "editorial",
-      "lastBuilt": "2026-12-11T15:21:30.490902Z"
+      "lastBuilt": "2026-12-12T09:44:42.086388Z"
     },
     {
       "id": "9c24cc58315b",
@@ -215,7 +215,7 @@
       "buyerAlert": "Registration closes early",
       "urgent": true,
       "urgency": "past",
-      "daysToSale": -86,
+      "daysToSale": -87,
       "lots": [
         {
           "artist": "Francis Newton Souza",
@@ -235,7 +235,7 @@
         }
       ],
       "sourceMode": "editorial",
-      "lastBuilt": "2026-12-11T15:21:30.490902Z"
+      "lastBuilt": "2026-12-12T09:44:42.086388Z"
     },
     {
       "id": "d36a11be74fc",
@@ -252,10 +252,10 @@
       "buyerAlert": "Uses remittance allowance",
       "urgent": false,
       "urgency": "past",
-      "daysToSale": -86,
+      "daysToSale": -87,
       "lots": [],
       "sourceMode": "editorial",
-      "lastBuilt": "2026-12-11T15:21:30.490902Z"
+      "lastBuilt": "2026-12-12T09:44:42.086388Z"
     },
     {
       "id": "6b728507ced0",
@@ -272,10 +272,10 @@
       "buyerAlert": "Provenance checks needed",
       "urgent": true,
       "urgency": "past",
-      "daysToSale": -85,
+      "daysToSale": -86,
       "lots": [],
       "sourceMode": "editorial",
-      "lastBuilt": "2026-12-11T15:21:30.490902Z"
+      "lastBuilt": "2026-12-12T09:44:42.086388Z"
     },
     {
       "id": "13b9d9d02fc0",
@@ -292,7 +292,7 @@
       "buyerAlert": "No corridor cost if resident",
       "urgent": false,
       "urgency": "past",
-      "daysToSale": -83,
+      "daysToSale": -84,
       "lots": [
         {
           "artist": "Francis Newton Souza",
@@ -312,7 +312,7 @@
         }
       ],
       "sourceMode": "editorial",
-      "lastBuilt": "2026-12-11T15:21:30.490902Z"
+      "lastBuilt": "2026-12-12T09:44:42.086388Z"
     },
     {
       "id": "8760b38d76d6",
@@ -329,7 +329,7 @@
       "buyerAlert": "Non-exportable lots flagged",
       "urgent": true,
       "urgency": "past",
-      "daysToSale": -81,
+      "daysToSale": -82,
       "lots": [
         {
           "artist": "Karkota Dynasty, Kashmir",
@@ -349,7 +349,7 @@
         }
       ],
       "sourceMode": "editorial",
-      "lastBuilt": "2026-12-11T15:21:30.490902Z"
+      "lastBuilt": "2026-12-12T09:44:42.086388Z"
     },
     {
       "id": "82824435ff6b",
@@ -366,7 +366,7 @@
       "buyerAlert": "Two Navratna lots",
       "urgent": true,
       "urgency": "past",
-      "daysToSale": -78,
+      "daysToSale": -79,
       "lots": [
         {
           "artist": "Amrita Sher-Gil",
@@ -386,7 +386,7 @@
         }
       ],
       "sourceMode": "editorial",
-      "lastBuilt": "2026-12-11T15:21:30.490902Z"
+      "lastBuilt": "2026-12-12T09:44:42.086388Z"
     },
     {
       "id": "b55b93af4a96",
@@ -403,10 +403,10 @@
       "buyerAlert": "Sale this week",
       "urgent": true,
       "urgency": "past",
-      "daysToSale": -73,
+      "daysToSale": -74,
       "lots": [],
       "sourceMode": "editorial",
-      "lastBuilt": "2026-12-11T15:21:30.490902Z"
+      "lastBuilt": "2026-12-12T09:44:42.086388Z"
     },
     {
       "id": "49959d6588b0",
@@ -423,7 +423,7 @@
       "buyerAlert": "Uses remittance allowance",
       "urgent": false,
       "urgency": "past",
-      "daysToSale": -73,
+      "daysToSale": -74,
       "lots": [
         {
           "artist": "Maqbool Fida Husain",
@@ -443,7 +443,7 @@
         }
       ],
       "sourceMode": "editorial",
-      "lastBuilt": "2026-12-11T15:21:30.490902Z"
+      "lastBuilt": "2026-12-12T09:44:42.086388Z"
     },
     {
       "id": "02cec4bad9db",
@@ -460,10 +460,10 @@
       "buyerAlert": "Cross-border movement check",
       "urgent": false,
       "urgency": "past",
-      "daysToSale": -58,
+      "daysToSale": -59,
       "lots": [],
       "sourceMode": "editorial",
-      "lastBuilt": "2026-12-11T15:21:30.490902Z"
+      "lastBuilt": "2026-12-12T09:44:42.086388Z"
     },
     {
       "id": "e26dc2846154",
@@ -480,10 +480,10 @@
       "buyerAlert": "Priority bidding: 13 Oct, 5pm BST",
       "urgent": true,
       "urgency": "past",
-      "daysToSale": -57,
+      "daysToSale": -58,
       "lots": [],
       "sourceMode": "editorial",
-      "lastBuilt": "2026-12-11T15:21:30.490902Z"
+      "lastBuilt": "2026-12-12T09:44:42.086388Z"
     },
     {
       "id": "369dedf97574",
@@ -500,10 +500,10 @@
       "buyerAlert": "Priority bidding: 19 Oct, 4pm CEST",
       "urgent": true,
       "urgency": "past",
-      "daysToSale": -51,
+      "daysToSale": -52,
       "lots": [],
       "sourceMode": "editorial",
-      "lastBuilt": "2026-12-11T15:21:30.490902Z"
+      "lastBuilt": "2026-12-12T09:44:42.086388Z"
     },
     {
       "id": "d471ebde683b",
@@ -520,10 +520,10 @@
       "buyerAlert": "French export check",
       "urgent": false,
       "urgency": "past",
-      "daysToSale": -50,
+      "daysToSale": -51,
       "lots": [],
       "sourceMode": "editorial",
-      "lastBuilt": "2026-12-11T15:21:30.490902Z"
+      "lastBuilt": "2026-12-12T09:44:42.086388Z"
     },
     {
       "id": "569945a3c4e3",
@@ -540,10 +540,10 @@
       "buyerAlert": "Provenance / movement review",
       "urgent": false,
       "urgency": "past",
-      "daysToSale": -42,
+      "daysToSale": -43,
       "lots": [],
       "sourceMode": "editorial",
-      "lastBuilt": "2026-12-11T15:21:30.490902Z"
+      "lastBuilt": "2026-12-12T09:44:42.086388Z"
     },
     {
       "id": "e7a6815d43b5",
@@ -560,10 +560,10 @@
       "buyerAlert": "",
       "urgent": false,
       "urgency": "past",
-      "daysToSale": -22,
+      "daysToSale": -23,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-11T15:21:30.490902Z"
+      "lastBuilt": "2026-12-12T09:44:42.086388Z"
     },
     {
       "id": "5b885e7f7deb",
@@ -580,10 +580,10 @@
       "buyerAlert": "",
       "urgent": false,
       "urgency": "past",
-      "daysToSale": -21,
+      "daysToSale": -22,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-11T15:21:30.490902Z"
+      "lastBuilt": "2026-12-12T09:44:42.086388Z"
     },
     {
       "id": "071bcff25c74",
@@ -600,10 +600,10 @@
       "buyerAlert": "",
       "urgent": false,
       "urgency": "past",
-      "daysToSale": -20,
+      "daysToSale": -21,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-11T15:21:30.490902Z"
+      "lastBuilt": "2026-12-12T09:44:42.086388Z"
     },
     {
       "id": "f90db53730fc",
@@ -620,10 +620,10 @@
       "buyerAlert": "",
       "urgent": false,
       "urgency": "past",
-      "daysToSale": -15,
+      "daysToSale": -16,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-11T15:21:30.490902Z"
+      "lastBuilt": "2026-12-12T09:44:42.086388Z"
     },
     {
       "id": "392422ae0c96",
@@ -640,10 +640,10 @@
       "buyerAlert": "",
       "urgent": false,
       "urgency": "past",
-      "daysToSale": -15,
+      "daysToSale": -16,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-11T15:21:30.490902Z"
+      "lastBuilt": "2026-12-12T09:44:42.086388Z"
     },
     {
       "id": "2697bb63d10c",
@@ -660,10 +660,10 @@
       "buyerAlert": "",
       "urgent": false,
       "urgency": "past",
-      "daysToSale": -14,
+      "daysToSale": -15,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-11T15:21:30.490902Z"
+      "lastBuilt": "2026-12-12T09:44:42.086388Z"
     },
     {
       "id": "9e9691d8978f",
@@ -680,10 +680,10 @@
       "buyerAlert": "",
       "urgent": false,
       "urgency": "past",
-      "daysToSale": -14,
+      "daysToSale": -15,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-11T15:21:30.490902Z"
+      "lastBuilt": "2026-12-12T09:44:42.086388Z"
     },
     {
       "id": "87971faec230",
@@ -700,10 +700,10 @@
       "buyerAlert": "",
       "urgent": false,
       "urgency": "past",
-      "daysToSale": -10,
+      "daysToSale": -11,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-11T15:21:30.490902Z"
+      "lastBuilt": "2026-12-12T09:44:42.086388Z"
     },
     {
       "id": "255093adbcaa",
@@ -720,10 +720,10 @@
       "buyerAlert": "",
       "urgent": false,
       "urgency": "past",
-      "daysToSale": -10,
+      "daysToSale": -11,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-11T15:21:30.490902Z"
+      "lastBuilt": "2026-12-12T09:44:42.086388Z"
     },
     {
       "id": "a4126ce56445",
@@ -740,10 +740,10 @@
       "buyerAlert": "",
       "urgent": false,
       "urgency": "past",
-      "daysToSale": -7,
+      "daysToSale": -8,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-11T15:21:30.490902Z"
+      "lastBuilt": "2026-12-12T09:44:42.086388Z"
     },
     {
       "id": "fadf77dde94f",
@@ -760,10 +760,10 @@
       "buyerAlert": "",
       "urgent": false,
       "urgency": "past",
-      "daysToSale": -7,
+      "daysToSale": -8,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-11T15:21:30.490902Z"
+      "lastBuilt": "2026-12-12T09:44:42.086388Z"
     },
     {
       "id": "5904321a0123",
@@ -780,10 +780,10 @@
       "buyerAlert": "",
       "urgent": false,
       "urgency": "past",
-      "daysToSale": -6,
+      "daysToSale": -7,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-11T15:21:30.490902Z"
+      "lastBuilt": "2026-12-12T09:44:42.086388Z"
     },
     {
       "id": "9d20908151d4",
@@ -800,10 +800,50 @@
       "buyerAlert": "",
       "urgent": false,
       "urgency": "past",
+      "daysToSale": -2,
+      "lots": [],
+      "sourceMode": "feed",
+      "lastBuilt": "2026-12-12T09:44:42.086388Z"
+    },
+    {
+      "id": "14870b760e91",
+      "house": "Lempertz",
+      "houseCode": "L",
+      "logo": null,
+      "logoStatus": "permission_required",
+      "sale": "Auction 1305",
+      "city": "Cologne",
+      "saleDate": "2026-12-11",
+      "dateLabel": "Friday 11 December 2026 | 11 am",
+      "url": "https://www.lempertz.com/en/auctions.html",
+      "note": "Imported from Lempertz’s official auctions page.",
+      "buyerAlert": "",
+      "urgent": false,
+      "urgency": "past",
       "daysToSale": -1,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-11T15:21:30.490902Z"
+      "lastBuilt": "2026-12-12T09:44:42.086388Z"
+    },
+    {
+      "id": "bd2902fe1508",
+      "house": "Lempertz",
+      "houseCode": "L",
+      "logo": null,
+      "logoStatus": "permission_required",
+      "sale": "Auction 1305 – From the Inventory of Galerie Astamangala, Part 2",
+      "city": "Cologne",
+      "saleDate": "2026-12-11",
+      "dateLabel": "Friday 11 December 2026 | 11 am",
+      "url": "https://www.lempertz.com/en/auctions.html",
+      "note": "Imported from Lempertz’s official auctions page.",
+      "buyerAlert": "",
+      "urgent": false,
+      "urgency": "past",
+      "daysToSale": -1,
+      "lots": [],
+      "sourceMode": "feed",
+      "lastBuilt": "2026-12-12T09:44:42.086388Z"
     }
   ]
 }
