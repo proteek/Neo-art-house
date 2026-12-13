@@ -1,6 +1,6 @@
 {
   "_readme": "Generated every 6 hours. Public dataset contains upcoming sales only, from the editorial calendar plus explicitly permitted official feeds.",
-  "updated": "2026-12-13T04:38:54.510611Z",
+  "updated": "2026-12-13T21:54:53.462766Z",
   "count": 9,
   "sourceCounts": {
     "feed": 9
@@ -29,7 +29,7 @@
       "daysToSale": 1,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-13T04:38:54.510611Z"
+      "lastBuilt": "2026-12-13T21:54:53.462766Z"
     },
     {
       "id": "2a4e0da305f8",
@@ -49,7 +49,7 @@
       "daysToSale": 2,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-13T04:38:54.510611Z"
+      "lastBuilt": "2026-12-13T21:54:53.462766Z"
     },
     {
       "id": "a63d6ceba115",
@@ -69,7 +69,7 @@
       "daysToSale": 2,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-13T04:38:54.510611Z"
+      "lastBuilt": "2026-12-13T21:54:53.462766Z"
     },
     {
       "id": "4c27ea5cd70d",
@@ -89,7 +89,7 @@
       "daysToSale": 2,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-13T04:38:54.510611Z"
+      "lastBuilt": "2026-12-13T21:54:53.462766Z"
     },
     {
       "id": "fd8ed89eb036",
@@ -109,7 +109,7 @@
       "daysToSale": 2,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-13T04:38:54.510611Z"
+      "lastBuilt": "2026-12-13T21:54:53.462766Z"
     },
     {
       "id": "6d8fe55f9182",
@@ -129,7 +129,7 @@
       "daysToSale": 2,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-13T04:38:54.510611Z"
+      "lastBuilt": "2026-12-13T21:54:53.462766Z"
     },
     {
       "id": "0fb7be03878a",
@@ -149,7 +149,7 @@
       "daysToSale": 2,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-13T04:38:54.510611Z"
+      "lastBuilt": "2026-12-13T21:54:53.462766Z"
     },
     {
       "id": "9745c3c8bde4",
@@ -169,7 +169,7 @@
       "daysToSale": 3,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-13T04:38:54.510611Z"
+      "lastBuilt": "2026-12-13T21:54:53.462766Z"
     },
     {
       "id": "700b3a9f17bd",
@@ -189,7 +189,7 @@
       "daysToSale": 8,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-13T04:38:54.510611Z"
+      "lastBuilt": "2026-12-13T21:54:53.462766Z"
     }
   ]
 }
