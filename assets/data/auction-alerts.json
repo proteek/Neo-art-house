@@ -1,12 +1,12 @@
 {
   "_readme": "Generated every 6 hours. Public dataset contains upcoming sales only, from the editorial calendar plus explicitly permitted official feeds.",
-  "updated": "2026-12-13T21:54:53.462766Z",
+  "updated": "2026-12-14T14:27:41.787391Z",
   "count": 9,
   "sourceCounts": {
     "feed": 9
   },
   "windows": {
-    "7": 8,
+    "7": 9,
     "30": 9,
     "90": 9
   },
@@ -26,10 +26,10 @@
       "buyerAlert": "",
       "urgent": false,
       "urgency": "critical",
-      "daysToSale": 1,
+      "daysToSale": 0,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-13T21:54:53.462766Z"
+      "lastBuilt": "2026-12-14T14:27:41.787391Z"
     },
     {
       "id": "2a4e0da305f8",
@@ -46,10 +46,10 @@
       "buyerAlert": "",
       "urgent": false,
       "urgency": "critical",
-      "daysToSale": 2,
+      "daysToSale": 1,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-13T21:54:53.462766Z"
+      "lastBuilt": "2026-12-14T14:27:41.787391Z"
     },
     {
       "id": "a63d6ceba115",
@@ -66,10 +66,10 @@
       "buyerAlert": "",
       "urgent": false,
       "urgency": "critical",
-      "daysToSale": 2,
+      "daysToSale": 1,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-13T21:54:53.462766Z"
+      "lastBuilt": "2026-12-14T14:27:41.787391Z"
     },
     {
       "id": "4c27ea5cd70d",
@@ -86,10 +86,10 @@
       "buyerAlert": "",
       "urgent": false,
       "urgency": "critical",
-      "daysToSale": 2,
+      "daysToSale": 1,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-13T21:54:53.462766Z"
+      "lastBuilt": "2026-12-14T14:27:41.787391Z"
     },
     {
       "id": "fd8ed89eb036",
@@ -106,10 +106,10 @@
       "buyerAlert": "",
       "urgent": false,
       "urgency": "critical",
-      "daysToSale": 2,
+      "daysToSale": 1,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-13T21:54:53.462766Z"
+      "lastBuilt": "2026-12-14T14:27:41.787391Z"
     },
     {
       "id": "6d8fe55f9182",
@@ -126,10 +126,10 @@
       "buyerAlert": "",
       "urgent": false,
       "urgency": "critical",
-      "daysToSale": 2,
+      "daysToSale": 1,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-13T21:54:53.462766Z"
+      "lastBuilt": "2026-12-14T14:27:41.787391Z"
     },
     {
       "id": "0fb7be03878a",
@@ -146,10 +146,10 @@
       "buyerAlert": "",
       "urgent": false,
       "urgency": "critical",
-      "daysToSale": 2,
+      "daysToSale": 1,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-13T21:54:53.462766Z"
+      "lastBuilt": "2026-12-14T14:27:41.787391Z"
     },
     {
       "id": "9745c3c8bde4",
@@ -165,11 +165,11 @@
       "note": "Imported from Christie’s official auction calendar.",
       "buyerAlert": "",
       "urgent": false,
-      "urgency": "soon",
-      "daysToSale": 3,
+      "urgency": "critical",
+      "daysToSale": 2,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-13T21:54:53.462766Z"
+      "lastBuilt": "2026-12-14T14:27:41.787391Z"
     },
     {
       "id": "700b3a9f17bd",
@@ -185,11 +185,11 @@
       "note": "Imported from AstaGuru’s official upcoming-auctions page.",
       "buyerAlert": "",
       "urgent": false,
-      "urgency": "upcoming",
-      "daysToSale": 8,
+      "urgency": "soon",
+      "daysToSale": 7,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-13T21:54:53.462766Z"
+      "lastBuilt": "2026-12-14T14:27:41.787391Z"
     }
   ]
 }
