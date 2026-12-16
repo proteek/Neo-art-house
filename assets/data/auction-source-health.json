@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T14:08:13.179335Z",
+  "updated": "2026-12-16T08:41:15.521236Z",
   "sources": [
     {
       "house": "Christie's",
@@ -8,7 +8,7 @@
       "calendarUrl": "https://www.christies.com/en/calendar",
       "status": "Official calendar adapter enabled",
       "reachable": true,
-      "recordsFound": 6
+      "recordsFound": 1
     },
     {
       "house": "Sotheby's",
@@ -35,7 +35,7 @@
       "calendarUrl": "https://www.phillips.com/",
       "status": "Official homepage auction adapter enabled",
       "reachable": true,
-      "recordsFound": 1
+      "recordsFound": 0
     },
     {
       "house": "Artcurial",
