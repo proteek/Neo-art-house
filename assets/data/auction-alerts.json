@@ -1,36 +1,16 @@
 {
   "_readme": "Generated every 6 hours. Public dataset contains upcoming sales only, from the editorial calendar plus explicitly permitted official feeds.",
-  "updated": "2026-12-16T21:12:48.408677Z",
-  "count": 2,
+  "updated": "2026-12-17T06:05:02.139997Z",
+  "count": 1,
   "sourceCounts": {
-    "feed": 2
+    "feed": 1
   },
   "windows": {
-    "7": 2,
-    "30": 2,
-    "90": 2
+    "7": 1,
+    "30": 1,
+    "90": 1
   },
   "alerts": [
-    {
-      "id": "9745c3c8bde4",
-      "house": "Christie's",
-      "houseCode": "CHR",
-      "logo": null,
-      "logoStatus": "permission_required",
-      "sale": "Joaillerie Paris",
-      "city": "Paris",
-      "saleDate": "2026-12-16",
-      "dateLabel": "4–16 DEC 2026",
-      "url": "https://www.christies.com/en/calendar",
-      "note": "Imported from Christie’s official auction calendar.",
-      "buyerAlert": "",
-      "urgent": false,
-      "urgency": "critical",
-      "daysToSale": 0,
-      "lots": [],
-      "sourceMode": "feed",
-      "lastBuilt": "2026-12-16T21:12:48.408677Z"
-    },
     {
       "id": "700b3a9f17bd",
       "house": "AstaGuru",
@@ -46,10 +26,10 @@
       "buyerAlert": "",
       "urgent": false,
       "urgency": "soon",
-      "daysToSale": 5,
+      "daysToSale": 4,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-16T21:12:48.408677Z"
+      "lastBuilt": "2026-12-17T06:05:02.139997Z"
     }
   ]
 }
