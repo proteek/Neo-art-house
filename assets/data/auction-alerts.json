@@ -1,6 +1,6 @@
 {
   "_readme": "Generated every 6 hours. Public dataset contains upcoming sales only, from the editorial calendar plus explicitly permitted official feeds.",
-  "updated": "2026-12-17T13:24:46.754782Z",
+  "updated": "2026-12-17T22:14:18.329079Z",
   "count": 1,
   "sourceCounts": {
     "feed": 1
@@ -29,7 +29,7 @@
       "daysToSale": 4,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-17T13:24:46.754782Z"
+      "lastBuilt": "2026-12-17T22:14:18.329079Z"
     }
   ]
 }
