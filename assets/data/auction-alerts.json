@@ -1,14 +1,14 @@
 {
   "_readme": "Generated every 6 hours. Public dataset contains upcoming sales only, from the editorial calendar plus explicitly permitted official feeds.",
-  "updated": "2026-12-18T12:58:59.371271Z",
-  "count": 1,
+  "updated": "2026-12-18T22:09:48.745467Z",
+  "count": 4,
   "sourceCounts": {
-    "feed": 1
+    "feed": 4
   },
   "windows": {
     "7": 1,
     "30": 1,
-    "90": 1
+    "90": 4
   },
   "alerts": [
     {
@@ -29,7 +29,67 @@
       "daysToSale": 3,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-18T12:58:59.371271Z"
+      "lastBuilt": "2026-12-18T22:09:48.745467Z"
+    },
+    {
+      "id": "418bad7687cb",
+      "house": "Phillips",
+      "houseCode": "PHI",
+      "logo": null,
+      "logoStatus": "permission_required",
+      "sale": "Editions: Evening Sale",
+      "city": "London",
+      "saleDate": "2027-01-21",
+      "dateLabel": "London Auction 21 January 2027",
+      "url": "https://www.phillips.com/",
+      "note": "Imported from Phillips’ official public auction page.",
+      "buyerAlert": "",
+      "urgent": false,
+      "urgency": "upcoming",
+      "daysToSale": 34,
+      "lots": [],
+      "sourceMode": "feed",
+      "lastBuilt": "2026-12-18T22:09:48.745467Z"
+    },
+    {
+      "id": "43dad4164451",
+      "house": "Phillips",
+      "houseCode": "PHI",
+      "logo": null,
+      "logoStatus": "permission_required",
+      "sale": "Banksy: Laugh Now, but One Day We’ll Be In Charge",
+      "city": "London",
+      "saleDate": "2027-01-23",
+      "dateLabel": "London Auction 23 January 2027",
+      "url": "https://www.phillips.com/",
+      "note": "Imported from Phillips’ official public auction page.",
+      "buyerAlert": "",
+      "urgent": false,
+      "urgency": "upcoming",
+      "daysToSale": 36,
+      "lots": [],
+      "sourceMode": "feed",
+      "lastBuilt": "2026-12-18T22:09:48.745467Z"
+    },
+    {
+      "id": "8f2e7f27a0c9",
+      "house": "Phillips",
+      "houseCode": "PHI",
+      "logo": null,
+      "logoStatus": "permission_required",
+      "sale": "Editions: Linocuts from The Grosvenor School: Winches, Windmills and London Buses",
+      "city": "London",
+      "saleDate": "2027-01-23",
+      "dateLabel": "London Auction 23 January 2027",
+      "url": "https://www.phillips.com/",
+      "note": "Imported from Phillips’ official public auction page.",
+      "buyerAlert": "",
+      "urgent": false,
+      "urgency": "upcoming",
+      "daysToSale": 36,
+      "lots": [],
+      "sourceMode": "feed",
+      "lastBuilt": "2026-12-18T22:09:48.745467Z"
     }
   ]
 }
