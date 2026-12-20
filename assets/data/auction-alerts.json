@@ -1,6 +1,6 @@
 {
   "_readme": "Generated every 6 hours. Public dataset contains upcoming sales only, from the editorial calendar plus explicitly permitted official feeds.",
-  "updated": "2026-12-20T12:35:18.939523Z",
+  "updated": "2026-12-20T21:44:46.696784Z",
   "count": 4,
   "sourceCounts": {
     "feed": 4
@@ -29,7 +29,7 @@
       "daysToSale": 1,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-20T12:35:18.939523Z"
+      "lastBuilt": "2026-12-20T21:44:46.696784Z"
     },
     {
       "id": "418bad7687cb",
@@ -49,7 +49,7 @@
       "daysToSale": 32,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-20T12:35:18.939523Z"
+      "lastBuilt": "2026-12-20T21:44:46.696784Z"
     },
     {
       "id": "43dad4164451",
@@ -69,7 +69,7 @@
       "daysToSale": 34,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-20T12:35:18.939523Z"
+      "lastBuilt": "2026-12-20T21:44:46.696784Z"
     },
     {
       "id": "8f2e7f27a0c9",
@@ -89,7 +89,7 @@
       "daysToSale": 34,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-20T12:35:18.939523Z"
+      "lastBuilt": "2026-12-20T21:44:46.696784Z"
     }
   ]
 }
