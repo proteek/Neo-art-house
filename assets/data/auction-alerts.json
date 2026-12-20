@@ -1,6 +1,6 @@
 {
   "_readme": "Generated every 6 hours. Public dataset contains upcoming sales only, from the editorial calendar plus explicitly permitted official feeds.",
-  "updated": "2026-12-19T21:28:07.399394Z",
+  "updated": "2026-12-20T05:16:39.668292Z",
   "count": 4,
   "sourceCounts": {
     "feed": 4
@@ -26,10 +26,10 @@
       "buyerAlert": "",
       "urgent": false,
       "urgency": "critical",
-      "daysToSale": 2,
+      "daysToSale": 1,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-19T21:28:07.399394Z"
+      "lastBuilt": "2026-12-20T05:16:39.668292Z"
     },
     {
       "id": "418bad7687cb",
@@ -46,10 +46,10 @@
       "buyerAlert": "",
       "urgent": false,
       "urgency": "upcoming",
-      "daysToSale": 33,
+      "daysToSale": 32,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-19T21:28:07.399394Z"
+      "lastBuilt": "2026-12-20T05:16:39.668292Z"
     },
     {
       "id": "43dad4164451",
@@ -66,10 +66,10 @@
       "buyerAlert": "",
       "urgent": false,
       "urgency": "upcoming",
-      "daysToSale": 35,
+      "daysToSale": 34,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-19T21:28:07.399394Z"
+      "lastBuilt": "2026-12-20T05:16:39.668292Z"
     },
     {
       "id": "8f2e7f27a0c9",
@@ -86,10 +86,10 @@
       "buyerAlert": "",
       "urgent": false,
       "urgency": "upcoming",
-      "daysToSale": 35,
+      "daysToSale": 34,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-19T21:28:07.399394Z"
+      "lastBuilt": "2026-12-20T05:16:39.668292Z"
     }
   ]
 }
