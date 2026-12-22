@@ -1,36 +1,16 @@
 {
   "_readme": "Generated every 6 hours. Public dataset contains upcoming sales only, from the editorial calendar plus explicitly permitted official feeds.",
-  "updated": "2026-12-21T15:44:17.134797Z",
-  "count": 4,
+  "updated": "2026-12-22T00:46:40.563971Z",
+  "count": 3,
   "sourceCounts": {
-    "feed": 4
+    "feed": 3
   },
   "windows": {
-    "7": 1,
+    "7": 0,
     "30": 1,
-    "90": 4
+    "90": 3
   },
   "alerts": [
-    {
-      "id": "700b3a9f17bd",
-      "house": "AstaGuru",
-      "houseCode": "AST",
-      "logo": null,
-      "logoStatus": "permission_required",
-      "sale": "Historic Masterpieces",
-      "city": "",
-      "saleDate": "2026-12-21",
-      "dateLabel": "19 Dec - 21 Dec, 2026",
-      "url": "https://www.astaguru.com/auctions/upcoming",
-      "note": "Imported from AstaGuru’s official upcoming-auctions page.",
-      "buyerAlert": "",
-      "urgent": false,
-      "urgency": "critical",
-      "daysToSale": 0,
-      "lots": [],
-      "sourceMode": "feed",
-      "lastBuilt": "2026-12-21T15:44:17.134797Z"
-    },
     {
       "id": "418bad7687cb",
       "house": "Phillips",
@@ -46,10 +26,10 @@
       "buyerAlert": "",
       "urgent": false,
       "urgency": "upcoming",
-      "daysToSale": 31,
+      "daysToSale": 30,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-21T15:44:17.134797Z"
+      "lastBuilt": "2026-12-22T00:46:40.563971Z"
     },
     {
       "id": "43dad4164451",
@@ -66,10 +46,10 @@
       "buyerAlert": "",
       "urgent": false,
       "urgency": "upcoming",
-      "daysToSale": 33,
+      "daysToSale": 32,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-21T15:44:17.134797Z"
+      "lastBuilt": "2026-12-22T00:46:40.563971Z"
     },
     {
       "id": "8f2e7f27a0c9",
@@ -86,10 +66,10 @@
       "buyerAlert": "",
       "urgent": false,
       "urgency": "upcoming",
-      "daysToSale": 33,
+      "daysToSale": 32,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-21T15:44:17.134797Z"
+      "lastBuilt": "2026-12-22T00:46:40.563971Z"
     }
   ]
 }
