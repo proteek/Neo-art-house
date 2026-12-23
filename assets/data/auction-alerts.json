@@ -1,6 +1,6 @@
 {
   "_readme": "Generated every 6 hours. Public dataset contains upcoming sales only, from the editorial calendar plus explicitly permitted official feeds.",
-  "updated": "2026-12-23T06:14:10.685110Z",
+  "updated": "2026-12-23T14:02:00.144330Z",
   "count": 11,
   "sourceCounts": {
     "feed": 11
@@ -29,7 +29,7 @@
       "daysToSale": 28,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-23T06:14:10.685110Z"
+      "lastBuilt": "2026-12-23T14:02:00.144330Z"
     },
     {
       "id": "7bdf2f36a136",
@@ -49,7 +49,7 @@
       "daysToSale": 28,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-23T06:14:10.685110Z"
+      "lastBuilt": "2026-12-23T14:02:00.144330Z"
     },
     {
       "id": "00297075d44a",
@@ -69,7 +69,7 @@
       "daysToSale": 29,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-23T06:14:10.685110Z"
+      "lastBuilt": "2026-12-23T14:02:00.144330Z"
     },
     {
       "id": "94ddd1828fdb",
@@ -89,7 +89,7 @@
       "daysToSale": 29,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-23T06:14:10.685110Z"
+      "lastBuilt": "2026-12-23T14:02:00.144330Z"
     },
     {
       "id": "418bad7687cb",
@@ -109,7 +109,7 @@
       "daysToSale": 29,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-23T06:14:10.685110Z"
+      "lastBuilt": "2026-12-23T14:02:00.144330Z"
     },
     {
       "id": "e4015a2f16f3",
@@ -129,7 +129,7 @@
       "daysToSale": 30,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-23T06:14:10.685110Z"
+      "lastBuilt": "2026-12-23T14:02:00.144330Z"
     },
     {
       "id": "289cef6398e2",
@@ -149,7 +149,7 @@
       "daysToSale": 30,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-23T06:14:10.685110Z"
+      "lastBuilt": "2026-12-23T14:02:00.144330Z"
     },
     {
       "id": "43dad4164451",
@@ -169,7 +169,7 @@
       "daysToSale": 31,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-23T06:14:10.685110Z"
+      "lastBuilt": "2026-12-23T14:02:00.144330Z"
     },
     {
       "id": "8f2e7f27a0c9",
@@ -189,7 +189,7 @@
       "daysToSale": 31,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-23T06:14:10.685110Z"
+      "lastBuilt": "2026-12-23T14:02:00.144330Z"
     },
     {
       "id": "e8c1251c6edc",
@@ -209,7 +209,7 @@
       "daysToSale": 35,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-23T06:14:10.685110Z"
+      "lastBuilt": "2026-12-23T14:02:00.144330Z"
     },
     {
       "id": "23412f290878",
@@ -229,7 +229,7 @@
       "daysToSale": 36,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-23T06:14:10.685110Z"
+      "lastBuilt": "2026-12-23T14:02:00.144330Z"
     }
   ]
 }
