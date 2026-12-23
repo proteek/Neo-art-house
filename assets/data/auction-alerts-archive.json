@@ -1,7 +1,7 @@
 {
   "_readme": "Historical auction alerts archived automatically by the six-hour builder.",
-  "updated": "2026-12-23T14:02:00.144330Z",
-  "count": 38,
+  "updated": "2026-12-23T23:12:47.605148Z",
+  "count": 33,
   "alerts": [
     {
       "id": "f5ea33d22849",
@@ -21,7 +21,7 @@
       "daysToSale": -201,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-23T14:02:00.144330Z"
+      "lastBuilt": "2026-12-23T23:12:47.605148Z"
     },
     {
       "id": "c56a2bcc9082",
@@ -41,7 +41,7 @@
       "daysToSale": -193,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-23T14:02:00.144330Z"
+      "lastBuilt": "2026-12-23T23:12:47.605148Z"
     },
     {
       "id": "5380e6549eb0",
@@ -61,7 +61,7 @@
       "daysToSale": -193,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-23T14:02:00.144330Z"
+      "lastBuilt": "2026-12-23T23:12:47.605148Z"
     },
     {
       "id": "204eb2cdb846",
@@ -81,7 +81,7 @@
       "daysToSale": -188,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-23T14:02:00.144330Z"
+      "lastBuilt": "2026-12-23T23:12:47.605148Z"
     },
     {
       "id": "baf4d2bdf0ea",
@@ -101,7 +101,7 @@
       "daysToSale": -175,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-23T14:02:00.144330Z"
+      "lastBuilt": "2026-12-23T23:12:47.605148Z"
     },
     {
       "id": "f5b78da02014",
@@ -138,7 +138,7 @@
         }
       ],
       "sourceMode": "editorial",
-      "lastBuilt": "2026-12-23T14:02:00.144330Z"
+      "lastBuilt": "2026-12-23T23:12:47.605148Z"
     },
     {
       "id": "ed11f4f724ef",
@@ -158,7 +158,7 @@
       "daysToSale": -104,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-23T14:02:00.144330Z"
+      "lastBuilt": "2026-12-23T23:12:47.605148Z"
     },
     {
       "id": "447d9e0a028c",
@@ -178,7 +178,7 @@
       "daysToSale": -99,
       "lots": [],
       "sourceMode": "editorial",
-      "lastBuilt": "2026-12-23T14:02:00.144330Z"
+      "lastBuilt": "2026-12-23T23:12:47.605148Z"
     },
     {
       "id": "db993b81e1cf",
@@ -198,7 +198,7 @@
       "daysToSale": -99,
       "lots": [],
       "sourceMode": "editorial",
-      "lastBuilt": "2026-12-23T14:02:00.144330Z"
+      "lastBuilt": "2026-12-23T23:12:47.605148Z"
     },
     {
       "id": "9c24cc58315b",
@@ -235,7 +235,7 @@
         }
       ],
       "sourceMode": "editorial",
-      "lastBuilt": "2026-12-23T14:02:00.144330Z"
+      "lastBuilt": "2026-12-23T23:12:47.605148Z"
     },
     {
       "id": "d36a11be74fc",
@@ -255,7 +255,7 @@
       "daysToSale": -98,
       "lots": [],
       "sourceMode": "editorial",
-      "lastBuilt": "2026-12-23T14:02:00.144330Z"
+      "lastBuilt": "2026-12-23T23:12:47.605148Z"
     },
     {
       "id": "6b728507ced0",
@@ -275,7 +275,7 @@
       "daysToSale": -97,
       "lots": [],
       "sourceMode": "editorial",
-      "lastBuilt": "2026-12-23T14:02:00.144330Z"
+      "lastBuilt": "2026-12-23T23:12:47.605148Z"
     },
     {
       "id": "13b9d9d02fc0",
@@ -312,7 +312,7 @@
         }
       ],
       "sourceMode": "editorial",
-      "lastBuilt": "2026-12-23T14:02:00.144330Z"
+      "lastBuilt": "2026-12-23T23:12:47.605148Z"
     },
     {
       "id": "8760b38d76d6",
@@ -349,7 +349,7 @@
         }
       ],
       "sourceMode": "editorial",
-      "lastBuilt": "2026-12-23T14:02:00.144330Z"
+      "lastBuilt": "2026-12-23T23:12:47.605148Z"
     },
     {
       "id": "82824435ff6b",
@@ -386,7 +386,7 @@
         }
       ],
       "sourceMode": "editorial",
-      "lastBuilt": "2026-12-23T14:02:00.144330Z"
+      "lastBuilt": "2026-12-23T23:12:47.605148Z"
     },
     {
       "id": "b55b93af4a96",
@@ -406,7 +406,7 @@
       "daysToSale": -85,
       "lots": [],
       "sourceMode": "editorial",
-      "lastBuilt": "2026-12-23T14:02:00.144330Z"
+      "lastBuilt": "2026-12-23T23:12:47.605148Z"
     },
     {
       "id": "49959d6588b0",
@@ -443,7 +443,7 @@
         }
       ],
       "sourceMode": "editorial",
-      "lastBuilt": "2026-12-23T14:02:00.144330Z"
+      "lastBuilt": "2026-12-23T23:12:47.605148Z"
     },
     {
       "id": "02cec4bad9db",
@@ -463,7 +463,7 @@
       "daysToSale": -70,
       "lots": [],
       "sourceMode": "editorial",
-      "lastBuilt": "2026-12-23T14:02:00.144330Z"
+      "lastBuilt": "2026-12-23T23:12:47.605148Z"
     },
     {
       "id": "e26dc2846154",
@@ -483,7 +483,7 @@
       "daysToSale": -69,
       "lots": [],
       "sourceMode": "editorial",
-      "lastBuilt": "2026-12-23T14:02:00.144330Z"
+      "lastBuilt": "2026-12-23T23:12:47.605148Z"
     },
     {
       "id": "369dedf97574",
@@ -503,7 +503,7 @@
       "daysToSale": -63,
       "lots": [],
       "sourceMode": "editorial",
-      "lastBuilt": "2026-12-23T14:02:00.144330Z"
+      "lastBuilt": "2026-12-23T23:12:47.605148Z"
     },
     {
       "id": "d471ebde683b",
@@ -523,7 +523,7 @@
       "daysToSale": -62,
       "lots": [],
       "sourceMode": "editorial",
-      "lastBuilt": "2026-12-23T14:02:00.144330Z"
+      "lastBuilt": "2026-12-23T23:12:47.605148Z"
     },
     {
       "id": "569945a3c4e3",
@@ -543,7 +543,7 @@
       "daysToSale": -54,
       "lots": [],
       "sourceMode": "editorial",
-      "lastBuilt": "2026-12-23T14:02:00.144330Z"
+      "lastBuilt": "2026-12-23T23:12:47.605148Z"
     },
     {
       "id": "e7a6815d43b5",
@@ -563,7 +563,7 @@
       "daysToSale": -34,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-23T14:02:00.144330Z"
+      "lastBuilt": "2026-12-23T23:12:47.605148Z"
     },
     {
       "id": "5b885e7f7deb",
@@ -583,7 +583,7 @@
       "daysToSale": -33,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-23T14:02:00.144330Z"
+      "lastBuilt": "2026-12-23T23:12:47.605148Z"
     },
     {
       "id": "071bcff25c74",
@@ -603,7 +603,7 @@
       "daysToSale": -32,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-23T14:02:00.144330Z"
+      "lastBuilt": "2026-12-23T23:12:47.605148Z"
     },
     {
       "id": "f90db53730fc",
@@ -623,7 +623,7 @@
       "daysToSale": -27,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-23T14:02:00.144330Z"
+      "lastBuilt": "2026-12-23T23:12:47.605148Z"
     },
     {
       "id": "392422ae0c96",
@@ -643,7 +643,7 @@
       "daysToSale": -27,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-23T14:02:00.144330Z"
+      "lastBuilt": "2026-12-23T23:12:47.605148Z"
     },
     {
       "id": "2697bb63d10c",
@@ -663,7 +663,7 @@
       "daysToSale": -26,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-23T14:02:00.144330Z"
+      "lastBuilt": "2026-12-23T23:12:47.605148Z"
     },
     {
       "id": "9e9691d8978f",
@@ -683,47 +683,7 @@
       "daysToSale": -26,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-23T14:02:00.144330Z"
-    },
-    {
-      "id": "87971faec230",
-      "house": "Lempertz",
-      "houseCode": "L",
-      "logo": null,
-      "logoStatus": "permission_required",
-      "sale": "Auction 1308 – Asian Arts Online",
-      "city": "",
-      "saleDate": "2026-12-01",
-      "dateLabel": "Online bidding opens on 1 December 2026 at 10:00 a.m. On 14 December 2026, lots will close consecutively from 1:00 p.m., at 30-second intervals. If a valid bid is accepted with less than two minutes remaining, two minutes are added to that lot’s current closing time. Further bids may trigger additional extensions. All lots will close no later than 5:00 p.m. All times are CET.",
-      "url": "https://www.lempertz.com/en/auctions.html",
-      "note": "Imported from Lempertz’s official auctions page.",
-      "buyerAlert": "",
-      "urgent": false,
-      "urgency": "past",
-      "daysToSale": -22,
-      "lots": [],
-      "sourceMode": "feed",
-      "lastBuilt": "2026-12-23T14:02:00.144330Z"
-    },
-    {
-      "id": "255093adbcaa",
-      "house": "Lempertz",
-      "houseCode": "L",
-      "logo": null,
-      "logoStatus": "permission_required",
-      "sale": "Auction 1308",
-      "city": "",
-      "saleDate": "2026-12-01",
-      "dateLabel": "Online bidding opens on 1 December 2026 at 10:00 a.m. On 14 December 2026, lots will close consecutively from 1:00 p.m., at 30-second intervals. If a valid bid is accepted with less than two minutes remaining, two minutes are added to that lot’s current closing time. Further bids may trigger additional extensions. All lots will close no later than 5:00 p.m. All times are CET.",
-      "url": "https://www.lempertz.com/en/auctions.html",
-      "note": "Imported from Lempertz’s official auctions page.",
-      "buyerAlert": "",
-      "urgent": false,
-      "urgency": "past",
-      "daysToSale": -22,
-      "lots": [],
-      "sourceMode": "feed",
-      "lastBuilt": "2026-12-23T14:02:00.144330Z"
+      "lastBuilt": "2026-12-23T23:12:47.605148Z"
     },
     {
       "id": "a4126ce56445",
@@ -743,7 +703,7 @@
       "daysToSale": -19,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-23T14:02:00.144330Z"
+      "lastBuilt": "2026-12-23T23:12:47.605148Z"
     },
     {
       "id": "fadf77dde94f",
@@ -763,7 +723,7 @@
       "daysToSale": -19,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-23T14:02:00.144330Z"
+      "lastBuilt": "2026-12-23T23:12:47.605148Z"
     },
     {
       "id": "5904321a0123",
@@ -783,67 +743,7 @@
       "daysToSale": -18,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-23T14:02:00.144330Z"
-    },
-    {
-      "id": "9d20908151d4",
-      "house": "Lempertz",
-      "houseCode": "L",
-      "logo": null,
-      "logoStatus": "permission_required",
-      "sale": "Auction 1305",
-      "city": "Cologne",
-      "saleDate": "2026-12-10",
-      "dateLabel": "Thursday 10 December 2026 | 6 pm",
-      "url": "https://www.lempertz.com/en/auctions.html",
-      "note": "Imported from Lempertz’s official auctions page.",
-      "buyerAlert": "",
-      "urgent": false,
-      "urgency": "past",
-      "daysToSale": -13,
-      "lots": [],
-      "sourceMode": "feed",
-      "lastBuilt": "2026-12-23T14:02:00.144330Z"
-    },
-    {
-      "id": "14870b760e91",
-      "house": "Lempertz",
-      "houseCode": "L",
-      "logo": null,
-      "logoStatus": "permission_required",
-      "sale": "Auction 1305",
-      "city": "Cologne",
-      "saleDate": "2026-12-11",
-      "dateLabel": "Friday 11 December 2026 | 11 am",
-      "url": "https://www.lempertz.com/en/auctions.html",
-      "note": "Imported from Lempertz’s official auctions page.",
-      "buyerAlert": "",
-      "urgent": false,
-      "urgency": "past",
-      "daysToSale": -12,
-      "lots": [],
-      "sourceMode": "feed",
-      "lastBuilt": "2026-12-23T14:02:00.144330Z"
-    },
-    {
-      "id": "bd2902fe1508",
-      "house": "Lempertz",
-      "houseCode": "L",
-      "logo": null,
-      "logoStatus": "permission_required",
-      "sale": "Auction 1305 – From the Inventory of Galerie Astamangala, Part 2",
-      "city": "Cologne",
-      "saleDate": "2026-12-11",
-      "dateLabel": "Friday 11 December 2026 | 11 am",
-      "url": "https://www.lempertz.com/en/auctions.html",
-      "note": "Imported from Lempertz’s official auctions page.",
-      "buyerAlert": "",
-      "urgent": false,
-      "urgency": "past",
-      "daysToSale": -12,
-      "lots": [],
-      "sourceMode": "feed",
-      "lastBuilt": "2026-12-23T14:02:00.144330Z"
+      "lastBuilt": "2026-12-23T23:12:47.605148Z"
     },
     {
       "id": "8c9e81187875",
@@ -863,7 +763,7 @@
       "daysToSale": -5,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-23T14:02:00.144330Z"
+      "lastBuilt": "2026-12-23T23:12:47.605148Z"
     }
   ]
 }

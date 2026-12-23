@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T14:01:48.691550Z",
+  "updated": "2026-12-23T23:12:36.275962Z",
   "sources": [
     {
       "house": "Christie's",
@@ -62,7 +62,7 @@
       "calendarUrl": "https://www.lempertz.com/en/auctions.html",
       "status": "Official auctions adapter enabled",
       "reachable": true,
-      "recordsFound": 21
+      "recordsFound": 16
     },
     {
       "house": "Dorotheum",
