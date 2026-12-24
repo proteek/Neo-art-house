@@ -1,6 +1,6 @@
 {
   "_readme": "Historical auction alerts archived automatically by the six-hour builder.",
-  "updated": "2026-12-24T06:21:06.621522Z",
+  "updated": "2026-12-24T18:55:45.243508Z",
   "count": 33,
   "alerts": [
     {
@@ -21,7 +21,7 @@
       "daysToSale": -202,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-24T06:21:06.621522Z"
+      "lastBuilt": "2026-12-24T18:55:45.243508Z"
     },
     {
       "id": "c56a2bcc9082",
@@ -41,7 +41,7 @@
       "daysToSale": -194,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-24T06:21:06.621522Z"
+      "lastBuilt": "2026-12-24T18:55:45.243508Z"
     },
     {
       "id": "5380e6549eb0",
@@ -61,7 +61,7 @@
       "daysToSale": -194,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-24T06:21:06.621522Z"
+      "lastBuilt": "2026-12-24T18:55:45.243508Z"
     },
     {
       "id": "204eb2cdb846",
@@ -81,7 +81,7 @@
       "daysToSale": -189,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-24T06:21:06.621522Z"
+      "lastBuilt": "2026-12-24T18:55:45.243508Z"
     },
     {
       "id": "baf4d2bdf0ea",
@@ -101,7 +101,7 @@
       "daysToSale": -176,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-24T06:21:06.621522Z"
+      "lastBuilt": "2026-12-24T18:55:45.243508Z"
     },
     {
       "id": "f5b78da02014",
@@ -138,7 +138,7 @@
         }
       ],
       "sourceMode": "editorial",
-      "lastBuilt": "2026-12-24T06:21:06.621522Z"
+      "lastBuilt": "2026-12-24T18:55:45.243508Z"
     },
     {
       "id": "ed11f4f724ef",
@@ -158,7 +158,7 @@
       "daysToSale": -105,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-24T06:21:06.621522Z"
+      "lastBuilt": "2026-12-24T18:55:45.243508Z"
     },
     {
       "id": "447d9e0a028c",
@@ -178,7 +178,7 @@
       "daysToSale": -100,
       "lots": [],
       "sourceMode": "editorial",
-      "lastBuilt": "2026-12-24T06:21:06.621522Z"
+      "lastBuilt": "2026-12-24T18:55:45.243508Z"
     },
     {
       "id": "db993b81e1cf",
@@ -198,7 +198,7 @@
       "daysToSale": -100,
       "lots": [],
       "sourceMode": "editorial",
-      "lastBuilt": "2026-12-24T06:21:06.621522Z"
+      "lastBuilt": "2026-12-24T18:55:45.243508Z"
     },
     {
       "id": "9c24cc58315b",
@@ -235,7 +235,7 @@
         }
       ],
       "sourceMode": "editorial",
-      "lastBuilt": "2026-12-24T06:21:06.621522Z"
+      "lastBuilt": "2026-12-24T18:55:45.243508Z"
     },
     {
       "id": "d36a11be74fc",
@@ -255,7 +255,7 @@
       "daysToSale": -99,
       "lots": [],
       "sourceMode": "editorial",
-      "lastBuilt": "2026-12-24T06:21:06.621522Z"
+      "lastBuilt": "2026-12-24T18:55:45.243508Z"
     },
     {
       "id": "6b728507ced0",
@@ -275,7 +275,7 @@
       "daysToSale": -98,
       "lots": [],
       "sourceMode": "editorial",
-      "lastBuilt": "2026-12-24T06:21:06.621522Z"
+      "lastBuilt": "2026-12-24T18:55:45.243508Z"
     },
     {
       "id": "13b9d9d02fc0",
@@ -312,7 +312,7 @@
         }
       ],
       "sourceMode": "editorial",
-      "lastBuilt": "2026-12-24T06:21:06.621522Z"
+      "lastBuilt": "2026-12-24T18:55:45.243508Z"
     },
     {
       "id": "8760b38d76d6",
@@ -349,7 +349,7 @@
         }
       ],
       "sourceMode": "editorial",
-      "lastBuilt": "2026-12-24T06:21:06.621522Z"
+      "lastBuilt": "2026-12-24T18:55:45.243508Z"
     },
     {
       "id": "82824435ff6b",
@@ -386,7 +386,7 @@
         }
       ],
       "sourceMode": "editorial",
-      "lastBuilt": "2026-12-24T06:21:06.621522Z"
+      "lastBuilt": "2026-12-24T18:55:45.243508Z"
     },
     {
       "id": "b55b93af4a96",
@@ -406,7 +406,7 @@
       "daysToSale": -86,
       "lots": [],
       "sourceMode": "editorial",
-      "lastBuilt": "2026-12-24T06:21:06.621522Z"
+      "lastBuilt": "2026-12-24T18:55:45.243508Z"
     },
     {
       "id": "49959d6588b0",
@@ -443,7 +443,7 @@
         }
       ],
       "sourceMode": "editorial",
-      "lastBuilt": "2026-12-24T06:21:06.621522Z"
+      "lastBuilt": "2026-12-24T18:55:45.243508Z"
     },
     {
       "id": "02cec4bad9db",
@@ -463,7 +463,7 @@
       "daysToSale": -71,
       "lots": [],
       "sourceMode": "editorial",
-      "lastBuilt": "2026-12-24T06:21:06.621522Z"
+      "lastBuilt": "2026-12-24T18:55:45.243508Z"
     },
     {
       "id": "e26dc2846154",
@@ -483,7 +483,7 @@
       "daysToSale": -70,
       "lots": [],
       "sourceMode": "editorial",
-      "lastBuilt": "2026-12-24T06:21:06.621522Z"
+      "lastBuilt": "2026-12-24T18:55:45.243508Z"
     },
     {
       "id": "369dedf97574",
@@ -503,7 +503,7 @@
       "daysToSale": -64,
       "lots": [],
       "sourceMode": "editorial",
-      "lastBuilt": "2026-12-24T06:21:06.621522Z"
+      "lastBuilt": "2026-12-24T18:55:45.243508Z"
     },
     {
       "id": "d471ebde683b",
@@ -523,7 +523,7 @@
       "daysToSale": -63,
       "lots": [],
       "sourceMode": "editorial",
-      "lastBuilt": "2026-12-24T06:21:06.621522Z"
+      "lastBuilt": "2026-12-24T18:55:45.243508Z"
     },
     {
       "id": "569945a3c4e3",
@@ -543,7 +543,7 @@
       "daysToSale": -55,
       "lots": [],
       "sourceMode": "editorial",
-      "lastBuilt": "2026-12-24T06:21:06.621522Z"
+      "lastBuilt": "2026-12-24T18:55:45.243508Z"
     },
     {
       "id": "e7a6815d43b5",
@@ -563,7 +563,7 @@
       "daysToSale": -35,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-24T06:21:06.621522Z"
+      "lastBuilt": "2026-12-24T18:55:45.243508Z"
     },
     {
       "id": "5b885e7f7deb",
@@ -583,7 +583,7 @@
       "daysToSale": -34,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-24T06:21:06.621522Z"
+      "lastBuilt": "2026-12-24T18:55:45.243508Z"
     },
     {
       "id": "071bcff25c74",
@@ -603,7 +603,7 @@
       "daysToSale": -33,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-24T06:21:06.621522Z"
+      "lastBuilt": "2026-12-24T18:55:45.243508Z"
     },
     {
       "id": "f90db53730fc",
@@ -623,7 +623,7 @@
       "daysToSale": -28,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-24T06:21:06.621522Z"
+      "lastBuilt": "2026-12-24T18:55:45.243508Z"
     },
     {
       "id": "392422ae0c96",
@@ -643,7 +643,7 @@
       "daysToSale": -28,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-24T06:21:06.621522Z"
+      "lastBuilt": "2026-12-24T18:55:45.243508Z"
     },
     {
       "id": "2697bb63d10c",
@@ -663,7 +663,7 @@
       "daysToSale": -27,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-24T06:21:06.621522Z"
+      "lastBuilt": "2026-12-24T18:55:45.243508Z"
     },
     {
       "id": "9e9691d8978f",
@@ -683,7 +683,7 @@
       "daysToSale": -27,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-24T06:21:06.621522Z"
+      "lastBuilt": "2026-12-24T18:55:45.243508Z"
     },
     {
       "id": "a4126ce56445",
@@ -703,7 +703,7 @@
       "daysToSale": -20,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-24T06:21:06.621522Z"
+      "lastBuilt": "2026-12-24T18:55:45.243508Z"
     },
     {
       "id": "fadf77dde94f",
@@ -723,7 +723,7 @@
       "daysToSale": -20,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-24T06:21:06.621522Z"
+      "lastBuilt": "2026-12-24T18:55:45.243508Z"
     },
     {
       "id": "5904321a0123",
@@ -743,7 +743,7 @@
       "daysToSale": -19,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-24T06:21:06.621522Z"
+      "lastBuilt": "2026-12-24T18:55:45.243508Z"
     },
     {
       "id": "8c9e81187875",
@@ -763,7 +763,7 @@
       "daysToSale": -6,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-24T06:21:06.621522Z"
+      "lastBuilt": "2026-12-24T18:55:45.243508Z"
     }
   ]
 }

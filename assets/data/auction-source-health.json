@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T06:20:53.371453Z",
+  "updated": "2026-12-24T18:55:15.026302Z",
   "sources": [
     {
       "house": "Christie's",
@@ -106,8 +106,8 @@
       "enabled": true,
       "calendarUrl": "https://www.cguardian.com/",
       "status": "Official auction schedule adapter enabled · zero-result safe",
-      "reachable": true,
-      "recordsFound": 0
+      "reachable": false,
+      "error": "The read operation timed out"
     },
     {
       "house": "Poly Auction",
