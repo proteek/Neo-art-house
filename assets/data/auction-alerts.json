@@ -1,13 +1,13 @@
 {
   "_readme": "Generated every 6 hours. Public dataset contains upcoming sales only, from the editorial calendar plus explicitly permitted official feeds.",
-  "updated": "2026-12-23T23:12:47.605148Z",
+  "updated": "2026-12-24T06:21:06.621522Z",
   "count": 11,
   "sourceCounts": {
     "feed": 11
   },
   "windows": {
     "7": 0,
-    "30": 7,
+    "30": 9,
     "90": 11
   },
   "alerts": [
@@ -26,10 +26,10 @@
       "buyerAlert": "",
       "urgent": false,
       "urgency": "upcoming",
-      "daysToSale": 28,
+      "daysToSale": 27,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-23T23:12:47.605148Z"
+      "lastBuilt": "2026-12-24T06:21:06.621522Z"
     },
     {
       "id": "7bdf2f36a136",
@@ -46,10 +46,10 @@
       "buyerAlert": "",
       "urgent": false,
       "urgency": "upcoming",
-      "daysToSale": 28,
+      "daysToSale": 27,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-23T23:12:47.605148Z"
+      "lastBuilt": "2026-12-24T06:21:06.621522Z"
     },
     {
       "id": "00297075d44a",
@@ -66,10 +66,10 @@
       "buyerAlert": "",
       "urgent": false,
       "urgency": "upcoming",
-      "daysToSale": 29,
+      "daysToSale": 28,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-23T23:12:47.605148Z"
+      "lastBuilt": "2026-12-24T06:21:06.621522Z"
     },
     {
       "id": "94ddd1828fdb",
@@ -86,10 +86,10 @@
       "buyerAlert": "",
       "urgent": false,
       "urgency": "upcoming",
-      "daysToSale": 29,
+      "daysToSale": 28,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-23T23:12:47.605148Z"
+      "lastBuilt": "2026-12-24T06:21:06.621522Z"
     },
     {
       "id": "418bad7687cb",
@@ -106,10 +106,10 @@
       "buyerAlert": "",
       "urgent": false,
       "urgency": "upcoming",
-      "daysToSale": 29,
+      "daysToSale": 28,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-23T23:12:47.605148Z"
+      "lastBuilt": "2026-12-24T06:21:06.621522Z"
     },
     {
       "id": "e4015a2f16f3",
@@ -126,10 +126,10 @@
       "buyerAlert": "",
       "urgent": false,
       "urgency": "upcoming",
-      "daysToSale": 30,
+      "daysToSale": 29,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-23T23:12:47.605148Z"
+      "lastBuilt": "2026-12-24T06:21:06.621522Z"
     },
     {
       "id": "289cef6398e2",
@@ -146,10 +146,10 @@
       "buyerAlert": "",
       "urgent": false,
       "urgency": "upcoming",
-      "daysToSale": 30,
+      "daysToSale": 29,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-23T23:12:47.605148Z"
+      "lastBuilt": "2026-12-24T06:21:06.621522Z"
     },
     {
       "id": "43dad4164451",
@@ -166,10 +166,10 @@
       "buyerAlert": "",
       "urgent": false,
       "urgency": "upcoming",
-      "daysToSale": 31,
+      "daysToSale": 30,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-23T23:12:47.605148Z"
+      "lastBuilt": "2026-12-24T06:21:06.621522Z"
     },
     {
       "id": "8f2e7f27a0c9",
@@ -186,10 +186,10 @@
       "buyerAlert": "",
       "urgent": false,
       "urgency": "upcoming",
-      "daysToSale": 31,
+      "daysToSale": 30,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-23T23:12:47.605148Z"
+      "lastBuilt": "2026-12-24T06:21:06.621522Z"
     },
     {
       "id": "e8c1251c6edc",
@@ -206,10 +206,10 @@
       "buyerAlert": "",
       "urgent": false,
       "urgency": "upcoming",
-      "daysToSale": 35,
+      "daysToSale": 34,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-23T23:12:47.605148Z"
+      "lastBuilt": "2026-12-24T06:21:06.621522Z"
     },
     {
       "id": "23412f290878",
@@ -226,10 +226,10 @@
       "buyerAlert": "",
       "urgent": false,
       "urgency": "upcoming",
-      "daysToSale": 36,
+      "daysToSale": 35,
       "lots": [],
       "sourceMode": "feed",
-      "lastBuilt": "2026-12-23T23:12:47.605148Z"
+      "lastBuilt": "2026-12-24T06:21:06.621522Z"
     }
   ]
 }
